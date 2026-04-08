@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Welcome</title>
+
+</head>
+
+<body>
+
+  <script>
+    const arra = ['hello', 'world', 'search', 'good', 'search','Alice'];
+function searchArray(array, word){
+   let found = -1;
+for (let i = 0; i < array.length; i++) {
+  if (arra[i] === word) {
+    found = i;
+    break;
+  }
+}
+//console.log(arra.indexOf('search'));
+console.log(found);
+}
+searchArray(arra, 'Alice');
+  </script>
+
+</body>
+
+</html>

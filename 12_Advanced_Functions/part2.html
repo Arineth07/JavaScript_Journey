@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+
+</head>
+
+<body>
+<button onclick="" class="js-button">Click</button>
+<script>
+let EventClick1;
+  const buttonElement= document.querySelector('.js-button');
+  buttonElement.addEventListener('click',EventClick1 =function Clicked(){
+    console.log('Clicked');
+  })
+  
+  buttonElement.removeEventListener('click', EventClick1);
+  buttonElement.addEventListener('click',()=>{
+    console.log('Clicked2');
+  })
+  const arrowFunction=()=>{
+    console.log('hello');
+  }
+  arrowFunction();
+</script>
+    
+</body>
+
+</html>

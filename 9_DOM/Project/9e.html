@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>9e</title>
+
+</head>
+
+<body>
+  <input 
+  placeholder="name" 
+  class="js-name-input"
+  onkeydown="if(event.key === 'Enter') Show();"
+>
+<button onclick="Show()">Submit</button>
+  <p class="js-show"></p>
+  <script>
+    function Show() {
+      const nameInput = document.querySelector('.js-name-input');
+      document.querySelector('.js-show').innerHTML = `Your Name is: ${nameInput.value}`
+    }
+  </script>
+
+</body>
+
+</html>

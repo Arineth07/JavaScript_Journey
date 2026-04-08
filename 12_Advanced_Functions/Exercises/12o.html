@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+
+</head>
+
+<body>
+
+<script>
+const array =['egg','apple','egg','egg','ham'];
+function removeEgg(array){
+  let found=0;
+ const result = array.filter(item => {
+  if(item === 'egg' && found< 2){
+    found++;
+    return false;
+  }
+  return true;
+ });
+  console.log(result);
+}
+
+removeEgg(array);
+</script>
+    
+</body>
+
+</html>

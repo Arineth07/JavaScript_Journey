@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Welcome</title>
+
+</head>
+
+<body>
+
+  <script>
+    let arra = ['egg', 'apple', 'egg', 'egg', 'ham'];
+
+    function remove(array, word, n) {
+      let found = 0;
+      let copy = array.slice();
+      let reversed = copy.reverse();
+      for (let i = 0; i < reversed.length; i++) {
+        if (reversed[i] === word && found < n) {
+          reversed.splice(i, 1);
+          found++;
+          i--;
+        }
+      }
+      return reversed.reverse();
+    }
+    console.log(remove(arra, 'egg', 2));
+
+    console.log(arra);
+
+
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Function Paper_Rock_Scissors</title>
+</head>
+
+<body>
+
+  <button onclick="choice = A ; RPS();">Rock</button>
+  <button onclick="choice = B ; RPS();">Paper</button>
+  <button onclick="choice = C ; RPS();">Scissors</button>
+  <script>
+
+    let Comp;
+    let choice;
+    let rand;
+    let A = 'Rock', B = 'Paper', C = 'Scissors';
+
+
+    function RPS() {
+      rand = Math.random();
+      if (rand >= 0 && rand <= 1 / 3) {
+        Comp = B;
+        console.log(`Computer choosed ${Comp} `);
+      } else if (rand >= 1 / 3 && rand <= 2 / 3) {
+        Comp = A;
+        console.log(`Computer choosed ${Comp} `);
+      } else if (rand >= 2 / 3 && rand <= 1) {
+        Comp = C;
+        console.log(`Computer choosed ${Comp} `);
+      }
+      console.log(`You choosed ${choice}`);
+      if (choice == Comp) {
+        console.log('Tie');
+      } else {
+        Check();
+      }
+    }
+    function Check() {
+      if (choice == B && Comp == A) {
+        console.log('You win');
+      } else if (choice == B && Comp == C) {
+        console.log('You Lose');
+      } else if (choice == A && Comp == C) {
+        console.log('You win');
+      } else if (choice == A && Comp == B) {
+        console.log('You Lose');
+      } else if (choice == C && Comp == B) {
+        console.log('You win');
+      } else if (choice == C && Comp == A) {
+        console.log('You Lose');
+      }
+    }
+  </script>
+</body>
+
+</html>

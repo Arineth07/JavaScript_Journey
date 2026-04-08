@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Welcome</title>
+  <style>
+    body{
+      font-family:'Aerial';
+    }
+    .subscribe-button{
+      border: none;
+      background-color: black;
+      color: white;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      padding-left: 15px;
+      padding-right: 15px;
+      font-weight: bold;
+      border-radius: 50px;
+      cursor: pointer;
+      margin-bottom: 30px;
+    }
+
+    .is-subscribed{
+      background-color: rgb(207, 190, 190);
+      color: black;
+    }
+    .cost-input{
+      /* font-size: 15px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      padding-right: 10px;
+      padding-left: 10px; */
+      padding: 10px;
+
+    }
+    .Calculate-button{
+      background-color: green;
+      color: white;
+      border: none;
+      font-size:15px;
+      padding:10px 25px;
+      cursor:pointer;
+    }
+
+
+  </style>
+</head>
+
+<body>
+
+  <p>YouTube Subscribe Button</p>
+  <button onclick="subscribe()" class="js-sub subscribe-button">Subscribe</button>
+
+  <p>Amazon Shipping Calculator</p>
+  <input placeholder="Cost of Order" class="js-cost cost-input" onkeydown ='(handleCostkeydown(event))';>
+  <button onclick=" calculateTotal(); handleCostkeydown(event);" class ="Calculate-button">Calculate</button>
+
+  <p class="js-total"></p>
+
+  <script>
+    function handleCostkeydown(event) {
+      console.log(event.key);
+      if (event.key === 'Enter') {
+        calculateTotal();
+      }
+    }
+
+
+    function calculateTotal() {
+      const inputElement = document.querySelector('.js-cost');
+      const cost = Number(inputElement.value);
+      const total = cost < 40 ? cost + 10 : cost;
+      document.querySelector('.js-total').innerHTML = `Total Cost $${total}`;
+    }
+
+    function subscribe() {
+      const buttonElement = document.querySelector('.js-sub');
+      if (buttonElement.innerText === 'Subscribe') {
+        buttonElement.innerHTML = 'Subscribed';
+        buttonElement.classList.add('is-subscribed');
+      } else {
+        buttonElement.innerHTML = 'Subscribe';
+        buttonElement.classList.remove('is-subscribed');
+      }
+    }
+  </script>
+
+</body>
+
+</html>

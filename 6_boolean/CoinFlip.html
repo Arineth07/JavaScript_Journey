@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>CoinFlip</title>
+</head>
+
+<body>
+
+
+<script>
+let Rand = Math.random();
+let Result;
+let choose;
+let guess = 'Tail' ;
+console.log(`${Rand}`);
+if (Rand < 0.5) {
+  Result = 'Head';
+    console.log(`The computer choosed ${Result}.`);
+} else {
+  Result = 'Tail';
+ console.log(`The computer choosed ${Result}.`);
+}
+
+if (choose === Result) {
+  console.log('You win!');
+} else {
+  console.log('You lose!');
+}
+</script>
+
+<button onclick ="console.log('You choosed Head.'); choose = 'Head';">Head</button>
+<button onclick ="console.log('You choosed Tail.'); choose = 'Tail';">Tail</button>
+</body>
+
+</html>

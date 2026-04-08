@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Function Paper_Rock_Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <p style="line-height: 1.5;" class="title">Rock || Paper || Scissors</p>
+  <p style="line-height: 1.5;">Choose your move:</p>
+
+  <button onclick="RPS('Rock')" class="move-button"><img src="images/rock-emoji.png" class="move-icon"></button>
+  <button onclick="RPS('Paper')" class="move-button"><img src="images/paper-emoji.png" class="move-icon"></button>
+  <button onclick="RPS('Scissors')" class="move-button"><img src="images/scissors-emoji.png" class="move-icon"></button>
+
+  <p class="js-score score" style="line-height: 1.5"></p>
+  <p class="js-moves "></p>
+  <p class="js-result result"></p>
+
+  <button onclick="Reset()" class="reset-score-button">Reset</button>
+
+  <script src= "script.js"></script>
+</body>
+
+</html>

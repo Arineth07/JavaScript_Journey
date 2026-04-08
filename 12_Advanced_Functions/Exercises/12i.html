@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>App</title>
+</head>
+
+<body>
+  <button class="js-event1">Add</button>
+  <button class="js-event2">Remove</button>
+  <script>
+    let messages = 2;
+    const add=()=> {
+      messages++;
+    }
+    const Remove=()=> {
+      messages--;
+    }
+    setInterval( () =>{
+      if(messages ===0){
+        document.title='App';
+      }else if (document.title === 'App' && messages>0) {
+        document.title = `(${messages}) New messages`;
+      } else {
+        document.title = 'App';
+      }
+    }, 1000);
+      document.querySelector('.js-event1').addEventListener('click',()=>{
+      add();
+    });
+    document.querySelector('.js-event2').addEventListener('click',()=>{
+      Remove();
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+
+</head>
+
+<body>
+
+<script>
+const array =[1,-5,5,6,-9,-7,6,6,4,7,0];
+
+function countPositiveNumber(nums){
+  let positiveNumbers =0;
+
+  nums.forEach((num)=>{
+    if(num>0){
+      positiveNumbers++;
+    }
+  });
+  return positiveNumbers;
+}
+
+console.log(countPositiveNumber(array));
+</script>
+    
+</body>
+
+</html>

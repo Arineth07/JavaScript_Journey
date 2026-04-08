@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Objects</title>
+
+</head>
+
+<body>
+
+  <script>
+    // const  Students = {
+    //   name: 'Debasish',
+    //   age: 20,
+    //   Roll_no: 2401236104 ,
+    //   Sem: '4th'
+    // };
+
+    // console.log(Students);
+    // console.log(Students.name);
+    // console.log(Students.age);
+
+    // Students.cgpa = 8.87 ;
+    // console.log(Students);
+
+    // Student.BodyCount = 0;
+    // console.log(Students);
+
+    // delete Students.BodyCount;
+    // console.log(Students);
+
+    // console.log(typeof Students);
+
+   /* const product2 = {
+      name: 'shirt',
+      'delivery-time': "1-day",
+      rating: {
+        stars: 4.5,
+        reviews: 1000
+
+      },
+      fun: function func() {
+        console.log('This is fun');
+      }
+
+
+    };
+    console.log(product2);
+    console.log(product2.rating);
+    console.log(product2.name);
+    console.log(product2['name'])
+    console.log(product2.rating.stars);
+    product2.fun();
+    */
+
+    // Auto-Boxing, here javascript wraps the string to an object bcs of which we can access the properties and methods of the string which is actually an object here.
+   console.log('hello'.length);
+    console.log('hello'.toUpperCase());
+    console.log('Hello'.toLowerCase());
+
+const object1={
+  message:'hello'
+};
+
+const object2 = object1;
+console.log(object1);
+console.log(object2);
+
+object2.message = 'hi';
+console.log(object1); 
+console.log(object2);
+
+const object3={
+  message: object1.message
+};
+
+console.log(object3.message === object1.message);
+console.log(object2 === object1);
+
+const object4={
+  message: "Good Job.",
+  price:34
+};
+
+//const message = object4.message;
+const {message, price} = object4;
+console.log(message);
+console.log(price);
+
+const object5={
+  //message: message
+  message
+};
+console.log(object5);
+  </script>
+
+</body>
+
+</html>

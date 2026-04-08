@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>CoinFlip</title>
+</head>
+
+<body>
+
+
+  <button onclick="console.log('You choosed Head.'); check('Head');">Head</button>
+  <button onclick="console.log('You choosed Tail.'); check('Tail');">Tail</button>
+  <button onclick ="Reset();">Reset</button>
+
+  <script>
+  let Score = JSON.parse(localStorage.getItem('Score')) || {
+  win: 0,
+  lose: 0
+};
+
+const Statement = {
+  win: 'You win',
+  lose: 'You Lose'
+};
+
+function check(choose) {
+  const Rand = Math.random();
+  let Result;
+
+  if (Rand < 0.5) {
+    Result = 'Head';
+  } else {
+    Result = 'Tail';
+  }
+
+  console.log(`The computer chose ${Result}.`);
+
+  if (choose === Result) {
+    console.log(Statement.win);
+    updateScore('win');
+  } else {
+    console.log(Statement.lose);
+    updateScore('lose');
+  }
+}
+
+function updateScore(result) {
+  if (result === 'win') {
+    Score.win++;
+  } else {
+    Score.lose++;
+  }
+
+  localStorage.setItem('Score', JSON.stringify(Score));
+
+  console.log(`Wins: ${Score.win}, Losses: ${Score.lose}`);
+}
+
+function Reset() {
+  Score.win = 0;
+  Score.lose = 0;
+
+  localStorage.setItem('Score', JSON.stringify(Score));
+
+  console.log('Score was Reset.');
+  console.log(`Wins: ${Score.win}, Losses: ${Score.lose}`);
+}
+  </script>
+
+</body>
+
+</html>

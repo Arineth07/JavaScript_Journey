@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Welcome</title>
+
+</head>
+
+<body>
+
+  <script>
+    const arra = ['egg', 'oil', 'egg', 'egg', 'corn'];
+
+    function remove(array, word, n) {
+  let found = 0;
+
+  for (let i =0; i< array.length; i++) {
+    if (array[i] === word && found < n) {
+      array.splice(i, 1);
+      found++;
+      i--;
+    }
+  }
+}
+
+    remove(arra, 'egg', 2);
+    console.log(arra);
+
+  </script>
+
+</body>
+
+</html>

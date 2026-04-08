@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>cart Quantity</title>
+</head>
+
+<body>
+
+  <p style="line-height: 2.5;"> Cart Quantity</p>
+
+  <button onclick="
+   console.log(`Cart Quantity: ${cartQuantity}`);">
+    Show Quantity
+  </button>
+
+  <button onclick="
+   cartQuantity++; 
+   console.log(`Cart Quantity: ${cartQuantity}`);">
+    Add to Cart</button>
+      <button onclick="
+  cartQuantity +=2; 
+  console.log(`Cart Quantity: ${cartQuantity}`);">
+        +2
+      </button>
+
+      <button onclick="
+  cartQuantity +=3;
+  console.log(`Cart Quantity: ${cartQuantity}`);">
+        +3
+      </button>
+
+      <button onclick="
+  cartQuantity +=4;
+  console.log(`Cart Quantity: ${cartQuantity}`);">
+        +4
+      </button>
+
+      <button onclick="
+  cartQuantity +=5;
+  console.log(`Cart Quantity: ${cartQuantity}`);">
+        +5
+      </button>
+
+      <button onclick="
+  cartQuantity -=1;
+  console.log(`Cart Quantity: ${cartQuantity}`); console.log('Removed 1 item from cart.');">
+        Remove 1 From Cart
+      </button>
+
+       <button onclick="
+  cartQuantity -=2;
+  console.log(`Cart Quantity: ${cartQuantity}`); console.log('Removed 2 item from cart.');">
+        Remove 2 From Cart
+      </button>
+
+       <button onclick="
+  cartQuantity -=3;
+  console.log(`Cart Quantity: ${cartQuantity}`); console.log('Removed 3 item from cart.');">
+        Remove  3 From Cart
+      </button>
+
+
+      <button onclick="
+    cartQuantity = 0; console.log('Cart was reset.');
+     console.log(`Cart Quantity: ${cartQuantity}`);">
+        Reset
+        Cart
+      </button>
+
+      <script>
+        let cartQuantity = 0;
+      </script>
+</body>
+
+</html>

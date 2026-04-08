@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JSON</title>
+
+</head>
+
+<body>
+
+<script>
+  product ={
+    name:'Shirt',
+    price: '23$',
+    rating: {
+      stars: 4.5,
+      reviews: 1000
+    },
+    fun: function func(){
+      console.log('This is fun.');
+    } 
+  };
+  console.log(product);
+console.log( JSON.stringify(product));
+  console.log(typeof JSON.stringify(product));
+const jsonString = JSON.stringify(product);
+
+console.log(JSON.parse(jsonString));
+
+//LocalStorage
+localStorage.setItem('message','hello');
+
+console.log(localStorage.getItem('message','hello'));
+
+
+
+</script>
+    
+</body>
+
+</html>

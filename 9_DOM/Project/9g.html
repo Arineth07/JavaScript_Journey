@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Welcome</title>
+</head>
+
+<body>
+
+  <p>YouTube Subscribe Button</p>
+  <button onclick="subscribe()" class="js-sub">Subscribe</button>
+
+  <p>Amazon Shipping Calculator</p>
+  <input placeholder="Cost of Order" class="js-cost" onkeydown ='(handleCostkeydown(event))';>
+  <button onclick=" calculateTotal(); handleCostkeydown(event);">Calculate</button>
+
+  <p class="js-total"></p>
+
+  <script>
+    function handleCostkeydown(event) {
+      console.log(event.key);
+      if (event.key === 'Enter') {
+        calculateTotal();
+      }
+    }
+
+
+    function calculateTotal() {
+      const inputElement = document.querySelector('.js-cost');
+      const cost = Number(inputElement.value);
+      const total = cost < 40 ? (cost*100 + 1000)/100 : cost;
+      document.querySelector('.js-total').innerHTML = `Total Cost $${total}`;
+    }
+
+    function subscribe() {
+      const buttonElement = document.querySelector('.js-sub');
+      if (buttonElement.innerText === 'Subscribe') {
+        buttonElement.innerHTML = 'Subscribed';
+      } else {
+        buttonElement.innerHTML = 'Subscribe';
+      }
+    }
+  </script>
+
+</body>
+
+</html>
