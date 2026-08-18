@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+
+</head>
+
+<body>
+
+<script>
+  const numb = Math.random();
+  console.log(numb);
+  const A = "Heads";
+  const B = "Tails";
+  const guess = A;
+  if(numb < 0.5){
+    result = A;
+    console.log(`${result}`);
+  } else {
+    result = B;
+    console.log(`${result}`);
+  }
+  if (guess == result){
+    console.log("You win!");
+  } else {
+    console.log("You Lose!.")
+  }
+</script>
+
+</body>
+
+</html>

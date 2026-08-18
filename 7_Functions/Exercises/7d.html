@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Convert</title>
+</head>
+
+<body>
+<button onclick ="Celcius = prompt('Enter temperature in Celsius: ');ConvertF(Celcius);">Farenhite</button>
+<button onclick ="Farh = prompt('Enter temperature in Farhenhite: ');ConvertC(Farh);">Celcius</button>
+<script>
+function ConvertF(Celcius){
+  let Farhenhite = (Celcius *9 /5) +32 ;
+  console.log(`${Celcius}°C is ${Farhenhite}°F.`);
+}
+
+function ConvertC(Farh){
+  let Cel= (Farh -32)*5/9; ;
+  console.log(`${Cel}°C is ${Farh}°F.`);
+}
+</script>
+</body>
+
+</html>
