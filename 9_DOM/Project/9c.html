@@ -7,15 +7,15 @@
 </head>
 
 <body>
-  <button onclick ="document.querySelector('.js-choose').innerHTML = 'You Choose Head.';">Head</button>
-  <button onclick ="document.querySelector('.js-choose').innerHTML = 'You Choose Tail.';">Tail</button>
-
-  <p class ="js-choose"></p>
-
+<button onclick = "Showit('Heads')">Heads</button>
+<button onclick = "Showit('Tails')">Tails</button>
+<p class = "Show"></p>
 <script>
- 
+  function Showit(value){
+    document.querySelector('.Show').innerHTML = `You choose ${value}`;
+  }
 </script>
     
-</body>
+</body>cd
 
 </html>

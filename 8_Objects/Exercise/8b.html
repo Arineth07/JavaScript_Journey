@@ -2,38 +2,22 @@
 <html>
 
 <head>
-  <title>8b</title>
+    <title>Welcome</title>
 
 </head>
 
 <body>
 
-  <script>
-    const product1 = {
-      name: 'basketball',
-      price: 20.95
-    };
-    const product2 = {
-      name: 'Shirt',
-      price: 7.95
-    };
-    // console.log(product1);
-    product1.price = (20.95 + 0.5);
-    product1['delivery-time'] = "3-day";
-    console.log(product1);
-    console.log(product2);
-    function Compare(product1, product2) {
-      if (product1.price < product2.price) {
-        console.log(`${product2.name} is more exprensive.`);
-      } else {
-        console.log(`${product1.name} is more expensive.`);
-      }
-
-    }
-
-    Compare(product1, product2);
-  </script>
-
+<script>
+  const product ={
+    name: 'basketball',
+    price: '20.95$'
+  };
+  console.log(product);
+  product.price += 500;
+  console.log(product);
+</script>
+    
 </body>
 
 </html>

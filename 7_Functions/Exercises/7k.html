@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Cart Quantity</title>
+</head>
+
+<body>
+  <button onclick="
+      console.log(`Cart quantity: ${cartQuantity}`);
+    ">Show Quantity</button>
+
+  <button onclick="
+      UpdateCartQuantity(1)
+    ">Add to Cart</button>
+
+  <button onclick="
+      UpdateCartQuantity(2)
+    ">+2</button>
+
+  <button onclick="
+     UpdateCartQuantity(3)
+    ">+3</button>
+
+  <button onclick="
+      UpdateCartQuantity(4)
+    ">+4</button>
+
+  <button onclick="
+      UpdateCartQuantity(5)
+    ">+5</button>
+
+  <!-- vvv This code was changed. vvv -->
+  <button onclick="
+      UpdateCartQuantity(-1)
+    ">Remove from cart</button>
+
+  <button onclick="
+      UpdateCartQuantity(-2)
+    ">-2</button>
+
+  <button onclick="
+      UpdateCartQuantity(-3)
+    ">-3</button>
+
+  <!-- ^^^ This code was changed. ^^^ -->
+
+  <button onclick="
+      cartQuantity = 0;
+      console.log('Cart was reset.');
+      console.log(`Cart quantity: ${cartQuantity}`);
+    ">Reset Cart</button>
+
+  <script>
+    let cartQuantity = 0;
+
+    function checkCartQuantity(value) {
+      if (cartQuantity + value > 10) {
+        alert('The cart is full');
+        return false;
+      } else if (cartQuantity + value < 0) {
+        alert('Not enough items in the cart');
+        return false;
+      }
+
+      return true;
+    }
+
+    function UpdateCartQuantity(change) {
+      if (checkCartQuantity(change)) {
+        cartQuantity += change;
+        console.log(`Cart quantity: ${cartQuantity}`);
+      }
+    }
+  </script>
+</body>
+
+</html>

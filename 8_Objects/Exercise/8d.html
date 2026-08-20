@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+
+</head>
+
+<body>
+
+<script>
+  const product1 ={
+    name: 'Basketball',
+    price: '20.95$',
+    deliveryTime: '3-days'
+  };
+   const product2 ={
+    name: 'T-shirt',
+    price: '18.95$',
+    deliveryTime: '2-days'
+  };
+
+  function CompareProducts(value1, value2){
+    if(value1.price > value2.price){
+      console.log(`${value1.name} is more expensive than ${value2.name}`);
+    } else if(value1.price < value2.price){
+      console.log(`${value2.name} is more expensive than ${value1.name}`);
+    } else {
+      console.log(`${value1.name} and ${value2.name} have the same price`);
+    }
+  }
+
+  CompareProducts(product1, product2);
+  
+</script>
+    
+</body>
+
+</html>

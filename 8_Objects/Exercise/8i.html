@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head></head>
+
+<body>
+  <button onclick="UserGuess(A)">Heads</button>
+  <button onclick="UserGuess(B)">Tails</button>
+  <script>
+
+    let A = "Heads";
+    let B = "Tails";
+    let guess = '';
+
+    let Score = {
+      wins: 0,
+      losses: 0
+    };
+
+
+
+
+    function UserGuess(value) {
+      const randomNumber = Math.random();
+      const result = randomNumber < 0.5 ? A : B;
+      guess = value;
+
+      const message = guess === result ? 'You win!' : 'You lose!';
+
+      console.log(message);
+
+      UpdateScore(Score, message);
+    }
+
+    function UpdateScore(Score, result) {
+      if (result === 'You win!') {
+        Score.wins++;
+      } else {
+        Score.losses++;
+      }
+      console.log(Score);
+    }
+
+  </script>
+</body>
+
+</html>

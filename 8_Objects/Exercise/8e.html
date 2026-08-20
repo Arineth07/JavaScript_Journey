@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Welcome</title>
+
+</head>
+
+<body>
+
+  <script>
+
+    function CompareProducts(value1, value2) {
+      if (value1.price > value2.price) {
+        console.log(`${value1.name} is more expensive than ${value2.name}`);
+      } else{
+        console.log(`${value2.name} is more expensive than ${value1.name}`);
+      }
+    }
+
+    function ProductCheck(value1, value2) {
+      if (value1.price === value2.price &&
+        value1.name === value2.name
+      ) {
+        console.log(`${value1.name} is same as ${value2.name}, Both are same products.`);
+      } else {
+        CompareProducts(value1, value2);
+      }
+    }
+
+
+    const product1 = {
+      name: 'Basketball',
+      price: '20.95$',
+      deliveryTime: '3-days'
+    };
+    const product2 = {
+      name: 'T-shirt',
+      price: '18.95$',
+      deliveryTime: '2-days'
+    };
+    const product3 = {
+      name: 'Basketball',
+      price: '20.95$',
+      deliveryTime: '3-days'
+    };
+
+
+
+    ProductCheck(product1, product3);
+
+  </script>
+
+</body>
+
+</html>
